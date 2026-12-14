@@ -1,0 +1,6 @@
+               <span class="feed-user-avatar">
+                                    <img
+                                        alt="<?= $escapeFeed($post['username']) ?>"
+                                        class="feed-user-avatar-image"
+                                        src="/favicon.ico">
+                                </span>
